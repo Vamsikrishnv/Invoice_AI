@@ -1,0 +1,40 @@
+[2025-10-02 17:22:43] pipeline start
+[2025-10-02 17:22:43] fetching PDFs from Box…
+[2025-10-02 17:22:45]   got invoice_1.pdf
+[2025-10-02 17:22:45]   got invoice_2.pdf
+[2025-10-02 17:22:46]   got invoice_3.pdf
+[2025-10-02 17:22:47]   got invoice_4.pdf
+[2025-10-02 17:22:47]   got invoice_5.pdf
+[2025-10-02 17:22:48]   got test_invoice.pdf
+[2025-10-02 17:22:58] db upsert: invoice_1.pdf -> Delta LLC, 5152.0, AI Subscription
+[2025-10-02 17:22:58] db upsert: invoice_2.pdf -> Beta Inc, 9792.0, Support Plan
+[2025-10-02 17:22:58] db upsert: invoice_3.pdf -> ACME Corp, 9999.0, PREMIUM PLAN
+[2025-10-02 17:22:58] db upsert: invoice_4.pdf -> Gamma Solutions, 5156.0, Data Analysis
+[2025-10-02 17:22:58] db upsert: invoice_5.pdf -> Delta LLC, 4288.0, Data Analysis
+[2025-10-02 17:22:58] db upsert: test_invoice.pdf -> ACME Corp, 5000.0, AI Subscription
+[2025-10-02 17:22:58] pipeline ok
+[2025-10-02 17:22:58] pipeline error: 'summary'
+[2025-10-02 17:35:25] pipeline start
+[2025-10-02 17:35:25] fetching PDFs from Box…
+[2025-10-02 17:35:26] pipeline error: 
+Message: The client credentials are invalid
+Status: 400
+URL: https://api.box.com/oauth2/token
+Method: POST
+Headers: {'date': 'Thu, 02 Oct 2025 21:35:25 GMT', 'content-type': 'application/json', 'set-cookie': 'box_visitor_id=68def01d7d6d68.85714543; expires=Fri, 02 Oct 2026 21:35:25 GMT; Max-Age=31536000; path=/; domain=.box.net; secure; SameSite=None, bv=STORCON-6147; expires=Thu, 09 Oct 2025 21:35:25 GMT; Max-Age=604800; path=/; domain=.app.box.net; secure, cn=16; expires=Fri, 02 Oct 2026 21:35:25 GMT; Max-Age=31536000; path=/; domain=.app.box.net; secure, site_preference=desktop; path=/; domain=.box.net; secure', 'x-envoy-upstream-service-time': '32', 'box-request-id': '03c6071ba4c2e4c31aee8f91b5a05d0eb', 'cache-control': 'no-store', 'strict-transport-security': 'max-age=31536000', 'via': '1.1 google', 'Alt-Svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000', 'Transfer-Encoding': 'chunked'}
+[2025-10-02 17:36:16] pipeline start
+[2025-10-02 17:36:16] fetching PDFs from Box…
+[2025-10-02 17:36:17]   got invoice_1.pdf
+[2025-10-02 17:36:18]   got invoice_2.pdf
+[2025-10-02 17:36:19]   got invoice_3.pdf
+[2025-10-02 17:36:19]   got invoice_4.pdf
+[2025-10-02 17:36:20]   got invoice_5.pdf
+[2025-10-02 17:36:21]   got test_invoice.pdf
+[2025-10-02 17:36:31] db upsert: invoice_1.pdf -> Delta LLC, 5152.0, AI Subscription
+[2025-10-02 17:36:31] db upsert: invoice_2.pdf -> Beta Inc, 9792.0, Support Plan
+[2025-10-02 17:36:31] db upsert: invoice_3.pdf -> ACME Corp, 9999.0, PREMIUM PLAN
+[2025-10-02 17:36:31] db upsert: invoice_4.pdf -> Gamma Solutions, 5156.0, Data Analysis
+[2025-10-02 17:36:31] db upsert: invoice_5.pdf -> Delta LLC, 4288.0, Data Analysis
+[2025-10-02 17:36:31] db upsert: test_invoice.pdf -> ACME Corp, 5000.0, AI Subscription
+[2025-10-02 17:36:31] pipeline ok
+[2025-10-02 17:36:31] pipeline error: 'summary'
