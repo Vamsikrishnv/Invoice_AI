@@ -52,7 +52,7 @@ You can replace Box with local uploads, Gemini with OpenAI, or SQLite with Postg
 
 ### 1. Clone the project
 ```bash
-git clone https://github.com/<your-username>/invoice-ai.git
+git clone https://github.com/Vamsikrishnv/Invoice_AI.git)
 cd invoice-ai/step3_multi_agent
 2. Create a virtual environment
 bash
